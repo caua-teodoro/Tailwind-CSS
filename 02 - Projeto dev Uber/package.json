@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./style/style.css -o ./style/output.css --watch1"
+    "dev": "npx @tailwindcss/cli -i ./style/style.css -o ./style/output.css --watch"
   },
   "keywords": [],
   "author": "",

@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@utility bg-city {
+  background-image: url("../src/assets/bg-city.png");
+}
+
+@utility bg-uber {
+  background-image: url("../src/assets/bguber.png");
+}
